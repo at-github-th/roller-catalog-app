@@ -1,0 +1,1001 @@
+[
+  {
+    "id": "f-oc-mobile",
+    "parent": "Progressive Checkout",
+    "type": "feature",
+    "area": "Apps",
+    "name": "Mobile-optimised checkout",
+    "status": "Yes",
+    "delivery": "Native",
+    "docs_urls": []
+  },
+  {
+    "id": "f-oc-basket",
+    "parent": "Progressive Checkout",
+    "type": "feature",
+    "area": "Apps",
+    "name": "Multi-product basket",
+    "status": "Yes",
+    "delivery": "Native",
+    "docs_urls": []
+  },
+  {
+    "id": "f-oc-accounts",
+    "parent": "Progressive Checkout",
+    "type": "feature",
+    "area": "Apps",
+    "name": "Online Accounts login",
+    "status": "Yes",
+    "delivery": "Native",
+    "docs_urls": []
+  },
+  {
+    "id": "f-oc-paypal",
+    "parent": "Progressive Checkout",
+    "type": "feature",
+    "area": "Apps",
+    "name": "PayPal integration",
+    "status": "Yes",
+    "delivery": "Native",
+    "docs_urls": []
+  },
+  {
+    "id": "f-oc-3rdparty",
+    "parent": "Progressive Checkout",
+    "type": "feature",
+    "area": "Apps",
+    "name": "Third-party ticketing links",
+    "status": "Requires Dev",
+    "delivery": "Requires Dev",
+    "workaround": "Use deep links + discount codes as a bridge.\nSteps:\n1) Create/confirm discount code set dedicated to partner sales.\n2) On partner site, link to ROLLER checkout with product/date preselected (deeplink params) and UTM tags.\n3) Guests purchase in ROLLER; discount validates partner sale.\n4) Reconcile via discount usage + UTM in analytics.\nCaveats: No live basket sync; refunds handled in partner system.",
+    "docs_urls": [
+      "https://confluence.example.com/display/ROLL/3rd-Party+Ticketing+via+Deep+Links"
+    ]
+  },
+  {
+    "id": "f-pos-unified",
+    "parent": "Integrated POS",
+    "type": "feature",
+    "area": "POS",
+    "name": "Unified ticketing & F&B",
+    "status": "Yes",
+    "delivery": "Native",
+    "docs_urls": []
+  },
+  {
+    "id": "f-pos-smartmenu",
+    "parent": "Integrated POS",
+    "type": "feature",
+    "area": "POS",
+    "name": "Smart Menu",
+    "status": "Yes",
+    "delivery": "Native",
+    "docs_urls": []
+  },
+  {
+    "id": "f-pos-discounts",
+    "parent": "Integrated POS",
+    "type": "feature",
+    "area": "POS",
+    "name": "POS Discounts flyout",
+    "status": "Yes",
+    "delivery": "Native",
+    "docs_urls": []
+  },
+  {
+    "id": "f-pos-refunds",
+    "parent": "Integrated POS",
+    "type": "feature",
+    "area": "POS",
+    "name": "Refunds & exchanges",
+    "status": "Yes",
+    "delivery": "Native",
+    "docs_urls": []
+  },
+  {
+    "id": "f-ssk-waivers",
+    "parent": "Self-Serve Kiosk",
+    "type": "feature",
+    "area": "POS",
+    "name": "Waiver capture at kiosk",
+    "status": "Yes",
+    "delivery": "Native",
+    "docs_urls": []
+  },
+  {
+    "id": "f-ssk-fnb",
+    "parent": "Self-Serve Kiosk",
+    "type": "feature",
+    "area": "POS",
+    "name": "F&B ordering",
+    "status": "Yes",
+    "delivery": "Native",
+    "docs_urls": []
+  },
+  {
+    "id": "f-ssk-gc",
+    "parent": "Self-Serve Kiosk",
+    "type": "feature",
+    "area": "POS",
+    "name": "Gift card redemption",
+    "status": "Requires Dev",
+    "delivery": "Requires Dev",
+    "docs_urls": []
+  },
+  {
+    "id": "f-bc-segments",
+    "parent": "Bookings & Capacity Management",
+    "type": "feature",
+    "area": "Venue Manager",
+    "name": "Audience segments",
+    "status": "Yes",
+    "delivery": "Native",
+    "docs_urls": []
+  },
+  {
+    "id": "f-bc-holds",
+    "parent": "Bookings & Capacity Management",
+    "type": "feature",
+    "area": "Venue Manager",
+    "name": "Capacity holds",
+    "status": "Yes",
+    "delivery": "Native",
+    "docs_urls": []
+  },
+  {
+    "id": "f-bc-multiproduct",
+    "parent": "Bookings & Capacity Management",
+    "type": "feature",
+    "area": "Venue Manager",
+    "name": "Multi-product carts",
+    "status": "Yes",
+    "delivery": "Native",
+    "docs_urls": []
+  },
+  {
+    "id": "f-pg-builder",
+    "parent": "Parties & Groups",
+    "type": "feature",
+    "area": "Venue Manager",
+    "name": "Party packages builder",
+    "status": "Yes",
+    "delivery": "Native",
+    "docs_urls": []
+  },
+  {
+    "id": "f-pg-runsheet",
+    "parent": "Parties & Groups",
+    "type": "feature",
+    "area": "Venue Manager",
+    "name": "Run-sheet management",
+    "status": "Yes",
+    "delivery": "Native",
+    "docs_urls": []
+  },
+  {
+    "id": "f-mb-recurring",
+    "parent": "Memberships",
+    "type": "feature",
+    "area": "Venue Manager",
+    "name": "Recurring billing",
+    "status": "Yes",
+    "delivery": "Native",
+    "docs_urls": []
+  },
+  {
+    "id": "f-mb-discounts",
+    "parent": "Memberships",
+    "type": "feature",
+    "area": "Venue Manager",
+    "name": "Membership discounts",
+    "status": "Yes",
+    "delivery": "Native",
+    "docs_urls": []
+  },
+  {
+    "id": "f-gc-digital",
+    "parent": "Gift Cards & Vouchers",
+    "type": "feature",
+    "area": "Venue Manager",
+    "name": "Digital gift cards",
+    "status": "Yes",
+    "delivery": "Native",
+    "docs_urls": []
+  },
+  {
+    "id": "f-gc-redeem",
+    "parent": "Gift Cards & Vouchers",
+    "type": "feature",
+    "area": "Venue Manager",
+    "name": "Online redemption",
+    "status": "Yes",
+    "delivery": "Native",
+    "docs_urls": []
+  },
+  {
+    "id": "f-wg-waivers",
+    "parent": "Waivers & Guest Profiles",
+    "type": "feature",
+    "area": "Venue Manager",
+    "name": "Digital waivers",
+    "status": "Yes",
+    "delivery": "Native",
+    "docs_urls": []
+  },
+  {
+    "id": "f-wg-tags",
+    "parent": "Waivers & Guest Profiles",
+    "type": "feature",
+    "area": "Venue Manager",
+    "name": "Guest tagging & preferences",
+    "status": "Yes",
+    "delivery": "Native",
+    "docs_urls": []
+  },
+  {
+    "id": "f-ra-revenue",
+    "parent": "HQ Analytics Dashboards",
+    "type": "feature",
+    "area": "Reporting & Analytics",
+    "name": "Revenue & operational reporting",
+    "status": "Yes",
+    "delivery": "Native",
+    "docs_urls": []
+  },
+  {
+    "id": "f-ra-qty",
+    "parent": "HQ Analytics Dashboards",
+    "type": "feature",
+    "area": "Reporting & Analytics",
+    "name": "Room/Product Sales (Qty)",
+    "status": "Yes",
+    "delivery": "Native",
+    "docs_urls": []
+  },
+  {
+    "id": "f-api-webhooks",
+    "parent": "REST / Data API",
+    "type": "feature",
+    "area": "Integrations",
+    "name": "Webhooks (bookings, payments, waivers)",
+    "status": "Yes",
+    "delivery": "Native",
+    "docs_urls": [
+      "https://mysupport.roller.software/hc/en-us/articles/360001653455-API-overview"
+    ]
+  },
+  {
+    "id": "f-api-exports",
+    "parent": "REST / Data API",
+    "type": "feature",
+    "area": "Integrations",
+    "name": "Data exports",
+    "status": "Yes",
+    "delivery": "Native",
+    "docs_urls": [
+      "https://mysupport.roller.software/hc/en-us/articles/360001653455-API-overview"
+    ]
+  },
+  {
+    "id": "f-int-mailchimp",
+    "parent": "CRM & Marketing Integrations",
+    "type": "feature",
+    "area": "Integrations",
+    "name": "Mailchimp",
+    "status": "Yes – with integration partner",
+    "delivery": "Partner",
+    "docs_urls": [
+      "https://www.roller.software/features/api-integrations/"
+    ]
+  },
+  {
+    "id": "f-int-cm",
+    "parent": "CRM & Marketing Integrations",
+    "type": "feature",
+    "area": "Integrations",
+    "name": "Campaign Monitor",
+    "status": "Yes – with integration partner",
+    "delivery": "Partner",
+    "docs_urls": [
+      "https://www.roller.software/features/api-integrations/"
+    ]
+  },
+  {
+    "id": "f-pay-3ds",
+    "parent": "Integrated Payment Processing",
+    "type": "feature",
+    "area": "Payments",
+    "name": "3-D Secure",
+    "status": "Yes",
+    "delivery": "Native",
+    "docs_urls": []
+  },
+  {
+    "id": "f-pay-token",
+    "parent": "Integrated Payment Processing",
+    "type": "feature",
+    "area": "Payments",
+    "name": "Tokenisation",
+    "status": "Yes",
+    "delivery": "Native",
+    "docs_urls": []
+  },
+  {
+    "id": "rfp-oc-wallets",
+    "parent": "Progressive Checkout",
+    "type": "feature",
+    "area": "Online Ticketing",
+    "name": "Digital wallets (Apple Pay / Google Pay)",
+    "status": "Yes"
+  },
+  {
+    "id": "rfp-oc-memberships",
+    "parent": "Progressive Checkout",
+    "type": "feature",
+    "area": "Online Ticketing",
+    "name": "Sell memberships online",
+    "status": "Yes"
+  },
+  {
+    "id": "rfp-oc-gc",
+    "parent": "Progressive Checkout",
+    "type": "feature",
+    "area": "Online Ticketing",
+    "name": "Gift cards in checkout",
+    "status": "Yes"
+  },
+  {
+    "id": "rfp-oc-bundles",
+    "parent": "Progressive Checkout",
+    "type": "feature",
+    "area": "Online Ticketing",
+    "name": "Bundles / packages",
+    "status": "Yes"
+  },
+  {
+    "id": "rfp-oc-timed",
+    "parent": "Progressive Checkout",
+    "type": "feature",
+    "area": "Online Ticketing",
+    "name": "Timed bookings support",
+    "status": "Yes"
+  },
+  {
+    "id": "rfp-oc-fnb-pre",
+    "parent": "Progressive Checkout",
+    "type": "feature",
+    "area": "Online Ticketing",
+    "name": "Online F&B pre-order",
+    "status": "Yes"
+  },
+  {
+    "id": "rfp-oc-guest-notes",
+    "parent": "Progressive Checkout",
+    "type": "feature",
+    "area": "Online Ticketing",
+    "name": "Guest notes capture",
+    "status": "Requires Dev",
+    "workaround": "Use a custom question mapped to booking notes.\nSteps:\n1) Create \"Guest notes\" custom question in Admin.\n2) Add it to the target checkout flows.\n3) View answers on booking details in VM.\nCaveats: Not editable by guests post-purchase.",
+    "docs_urls": [
+      "https://confluence.example.com/display/ROLL/Guest+Notes+via+Custom+Questions"
+    ]
+  },
+  {
+    "id": "rfp-crm-seg",
+    "parent": "Platform CRM",
+    "type": "product",
+    "area": "Venue Manager",
+    "name": "Guest segmentation",
+    "status": "Yes"
+  },
+  {
+    "id": "rfp-crm-email",
+    "parent": "Platform CRM",
+    "type": "product",
+    "area": "Venue Manager",
+    "name": "Email/SMS campaigns",
+    "status": "Yes"
+  },
+  {
+    "id": "rfp-crm-abandon",
+    "parent": "Platform CRM",
+    "type": "product",
+    "area": "Venue Manager",
+    "name": "Cart abandonment re-engagement",
+    "status": "Yes"
+  },
+  {
+    "id": "rfp-crm-bday",
+    "parent": "Platform CRM",
+    "type": "product",
+    "area": "Venue Manager",
+    "name": "Birthday reminders",
+    "status": "Yes"
+  },
+  {
+    "id": "rfp-vm-capacity",
+    "parent": "Bookings & Capacity Management",
+    "type": "feature",
+    "area": "Venue Manager",
+    "name": "Capacity schedules",
+    "status": "Yes"
+  },
+  {
+    "id": "rfp-vm-resources",
+    "parent": "Bookings & Capacity Management",
+    "type": "feature",
+    "area": "Venue Manager",
+    "name": "Resource management",
+    "status": "Yes"
+  },
+  {
+    "id": "rfp-vm-inventory",
+    "parent": "Bookings & Capacity Management",
+    "type": "feature",
+    "area": "Venue Manager",
+    "name": "Inventory control",
+    "status": "Yes"
+  },
+  {
+    "id": "rfp-vm-perms",
+    "parent": "Bookings & Capacity Management",
+    "type": "feature",
+    "area": "Venue Manager",
+    "name": "Staff permissions",
+    "status": "Yes"
+  },
+  {
+    "id": "rfp-ssk-tickets",
+    "parent": "Self-Serve Kiosk",
+    "type": "feature",
+    "area": "POS",
+    "name": "Ticket purchase",
+    "status": "Yes"
+  },
+  {
+    "id": "rfp-ssk-checkin",
+    "parent": "Self-Serve Kiosk",
+    "type": "feature",
+    "area": "POS",
+    "name": "Check-in",
+    "status": "Yes"
+  },
+  {
+    "id": "rfp-ssk-waivers",
+    "parent": "Self-Serve Kiosk",
+    "type": "feature",
+    "area": "POS",
+    "name": "Waiver signing",
+    "status": "Yes"
+  },
+  {
+    "id": "rfp-pos-retail",
+    "parent": "Integrated POS",
+    "type": "feature",
+    "area": "POS",
+    "name": "Retail & F&B sales",
+    "status": "Yes"
+  },
+  {
+    "id": "rfp-pos-tabs",
+    "parent": "Integrated POS",
+    "type": "feature",
+    "area": "POS",
+    "name": "Tabs / bar tabs",
+    "status": "Yes"
+  },
+  {
+    "id": "rfp-pos-print",
+    "parent": "Integrated POS",
+    "type": "feature",
+    "area": "POS",
+    "name": "Receipt & kitchen printing",
+    "status": "Yes"
+  },
+  {
+    "id": "rfp-pos-refunds",
+    "parent": "Integrated POS",
+    "type": "feature",
+    "area": "POS",
+    "name": "Refunds & exchanges",
+    "status": "Yes"
+  },
+  {
+    "id": "rfp-wv-multilingual",
+    "parent": "Waivers & Guest Profiles",
+    "type": "feature",
+    "area": "Venue Manager",
+    "name": "Multilingual waivers",
+    "status": "Yes"
+  },
+  {
+    "id": "rfp-wv-links",
+    "parent": "Waivers & Guest Profiles",
+    "type": "feature",
+    "area": "Venue Manager",
+    "name": "Email/SMS/QR signing",
+    "status": "Yes"
+  },
+  {
+    "id": "rfp-wv-groups",
+    "parent": "Waivers & Guest Profiles",
+    "type": "feature",
+    "area": "Venue Manager",
+    "name": "Group waiver management",
+    "status": "Yes"
+  },
+  {
+    "id": "rfp-mb-tiers",
+    "parent": "Memberships",
+    "type": "feature",
+    "area": "Venue Manager",
+    "name": "Tiers & benefits",
+    "status": "Yes"
+  },
+  {
+    "id": "rfp-mb-agreements",
+    "parent": "Memberships",
+    "type": "feature",
+    "area": "Venue Manager",
+    "name": "Agreements & T&Cs",
+    "status": "Yes"
+  },
+  {
+    "id": "rfp-mb-billing",
+    "parent": "Memberships",
+    "type": "feature",
+    "area": "Venue Manager",
+    "name": "Recurring billing",
+    "status": "Yes"
+  },
+  {
+    "id": "rfp-pg-resources",
+    "parent": "Parties & Groups",
+    "type": "feature",
+    "area": "Venue Manager",
+    "name": "Flexible resources & rooms",
+    "status": "Yes"
+  },
+  {
+    "id": "rfp-pg-extras",
+    "parent": "Parties & Groups",
+    "type": "feature",
+    "area": "Venue Manager",
+    "name": "Extras & upsells",
+    "status": "Yes"
+  },
+  {
+    "id": "rfp-fnb-mobile",
+    "parent": "Mobile F&B Ordering",
+    "type": "product",
+    "area": "POS",
+    "name": "Guest mobile ordering",
+    "status": "Beta"
+  },
+  {
+    "id": "rfp-fnb-cloudprint",
+    "parent": "Mobile F&B Ordering",
+    "type": "product",
+    "area": "POS",
+    "name": "Cloud printing",
+    "status": "Beta"
+  },
+  {
+    "id": "rfp-fnb-kds",
+    "parent": "Mobile F&B Ordering",
+    "type": "product",
+    "area": "POS",
+    "name": "Kitchen display routing",
+    "status": "Beta"
+  },
+  {
+    "id": "rfp-ra-bq",
+    "parent": "HQ Analytics Dashboards",
+    "type": "feature",
+    "area": "Reporting & Analytics",
+    "name": "BigQuery data export",
+    "status": "Yes"
+  },
+  {
+    "id": "rfp-ra-scheduled",
+    "parent": "HQ Analytics Dashboards",
+    "type": "feature",
+    "area": "Reporting & Analytics",
+    "name": "Scheduled reports",
+    "status": "Yes"
+  },
+  {
+    "id": "rfp-ra-perf",
+    "parent": "HQ Analytics Dashboards",
+    "type": "feature",
+    "area": "Reporting & Analytics",
+    "name": "Performance dashboards",
+    "status": "Yes"
+  },
+  {
+    "id": "rfp-gc-digital-physical",
+    "parent": "Gift Cards & Vouchers",
+    "type": "feature",
+    "area": "Venue Manager",
+    "name": "Digital & physical cards",
+    "status": "Yes"
+  },
+  {
+    "id": "rfp-gc-worldpay",
+    "parent": "Gift Cards & Vouchers",
+    "type": "feature",
+    "area": "Venue Manager",
+    "name": "Worldpay integration",
+    "status": "Yes – with integration partner"
+  },
+  {
+    "id": "rfp-gc-cross-channel",
+    "parent": "Gift Cards & Vouchers",
+    "type": "feature",
+    "area": "Venue Manager",
+    "name": "Cross-channel redemption",
+    "status": "Yes"
+  },
+  {
+    "id": "f-alert-deposit-missing-deadline",
+    "parent": "Operations & Alerts",
+    "type": "feature",
+    "area": "Store Alerts",
+    "name": "Alert: Deposit not entered by specific time",
+    "status": "Requires Dev",
+    "delivery": "Requires Dev",
+    "workaround": "Use webhook on cashiering events + scheduler to check cutoff; notify via SMS/Email/Slack."
+  },
+  {
+    "id": "f-alert-open-without-sales",
+    "parent": "Operations & Alerts",
+    "type": "feature",
+    "area": "Store Alerts",
+    "name": "Alert: Store open X minutes with no sales",
+    "status": "Requires Dev",
+    "delivery": "Requires Dev",
+    "workaround": "Webhook + cron watcher; threshold configurable per location (already feasible via APIs/webhooks)."
+  },
+  {
+    "id": "f-alert-high-value-trx",
+    "parent": "Operations & Alerts",
+    "type": "feature",
+    "area": "Store Alerts",
+    "name": "Alert: Transaction exceeds $X",
+    "status": "Requires Dev",
+    "delivery": "Requires Dev",
+    "workaround": "POS posts order.created webhook; rule engine triggers alert when total > limit."
+  },
+  {
+    "id": "f-alert-eod-missed",
+    "parent": "Operations & Alerts",
+    "type": "feature",
+    "area": "Store Alerts",
+    "name": "Alert: EOD not completed by HH:MM",
+    "status": "Requires Dev",
+    "delivery": "Requires Dev",
+    "workaround": "Scheduler checks closeout flag; escalates if incomplete by cutoff."
+  },
+  {
+    "id": "f-alert-sod-missed",
+    "parent": "Operations & Alerts",
+    "type": "feature",
+    "area": "Store Alerts",
+    "name": "Alert: SOD not initiated by HH:MM",
+    "status": "Requires Dev",
+    "delivery": "Requires Dev",
+    "workaround": "Scheduler watches first-login/open-drawer; alert if missing."
+  },
+  {
+    "id": "f-alert-security-level-change",
+    "parent": "Operations & Alerts",
+    "type": "feature",
+    "area": "Security",
+    "name": "Alert: Security level change",
+    "status": "Requires Dev",
+    "delivery": "Requires Dev",
+    "workaround": "Audit log hook on role/permission update -> real-time notification."
+  },
+  {
+    "id": "f-alert-security-change-attempt",
+    "parent": "Operations & Alerts",
+    "type": "feature",
+    "area": "Security",
+    "name": "Alert: User attempting security level change (from/to)",
+    "status": "Requires Dev",
+    "delivery": "Requires Dev",
+    "workaround": "Capture attempted change in audit log; notify with actor/prior/new level."
+  },
+  {
+    "id": "f-alert-datetime-change",
+    "parent": "Operations & Alerts",
+    "type": "feature",
+    "area": "Security",
+    "name": "Alert: System date/time changed (old/new)",
+    "status": "Requires Dev",
+    "delivery": "Requires Dev",
+    "workaround": "Agent on POS posts device_time.changed event; lock if drift > policy."
+  },
+  {
+    "id": "f-alert-panic-robbery",
+    "parent": "Operations & Alerts",
+    "type": "feature",
+    "area": "Safety",
+    "name": "Panic: Report Robbery",
+    "status": "Requires Dev",
+    "delivery": "Requires Dev",
+    "workaround": "Hotkey in POS raises high-priority alert to distro; optional silent printer codeword."
+  },
+  {
+    "id": "f-alert-panic-customer-entry",
+    "parent": "Operations & Alerts",
+    "type": "feature",
+    "area": "Safety",
+    "name": "Panic: Report Customer Entry",
+    "status": "Requires Dev",
+    "delivery": "Requires Dev"
+  },
+  {
+    "id": "f-alert-panic-smoke",
+    "parent": "Operations & Alerts",
+    "type": "feature",
+    "area": "Safety",
+    "name": "Panic: Report Smoke",
+    "status": "Requires Dev",
+    "delivery": "Requires Dev"
+  },
+  {
+    "id": "f-alert-panic-fire",
+    "parent": "Operations & Alerts",
+    "type": "feature",
+    "area": "Safety",
+    "name": "Panic: Report Fire",
+    "status": "Requires Dev",
+    "delivery": "Requires Dev"
+  },
+  {
+    "id": "f-alert-cooler-temp-ooc",
+    "parent": "Operations & Alerts",
+    "type": "feature",
+    "area": "Safety",
+    "name": "Alert: Cooler/Freezer temp out of compliance",
+    "status": "Requires Dev",
+    "delivery": "Requires Dev",
+    "workaround": "IoT probe integration posts telemetry; rule checks against threshold, alerts & logs."
+  },
+  {
+    "id": "f-ai-ss-inline",
+    "parent": "Point of Sale (POS)",
+    "type": "feature",
+    "area": "Suggestive Selling",
+    "name": "Prompts as items are entered",
+    "status": "Requires Dev",
+    "delivery": "Requires Dev"
+  },
+  {
+    "id": "f-ai-ss-end-of-order",
+    "parent": "Point of Sale (POS)",
+    "type": "feature",
+    "area": "Suggestive Selling",
+    "name": "Prompts at end of order to fill gaps",
+    "status": "Requires Dev",
+    "delivery": "Requires Dev"
+  },
+  {
+    "id": "f-ai-ss-pre-checkout",
+    "parent": "Point of Sale (POS)",
+    "type": "feature",
+    "area": "Suggestive Selling",
+    "name": "Prompts before end of transaction",
+    "status": "Requires Dev",
+    "delivery": "Requires Dev"
+  },
+  {
+    "id": "f-ai-ss-model",
+    "parent": "Point of Sale (POS)",
+    "type": "feature",
+    "area": "Suggestive Selling",
+    "name": "AI-driven suggestions (daypart/profitability/top-sellers)",
+    "status": "Requires Dev",
+    "delivery": "Requires Dev"
+  },
+  {
+    "id": "f-ai-ss-promotions",
+    "parent": "Point of Sale (POS)",
+    "type": "feature",
+    "area": "Suggestive Selling",
+    "name": "Prompt current promos/specials",
+    "status": "Requires Dev",
+    "delivery": "Requires Dev"
+  },
+  {
+    "id": "f-ai-ss-dimensions",
+    "parent": "Point of Sale (POS)",
+    "type": "feature",
+    "area": "Suggestive Selling",
+    "name": "Config by DOW/Daypart/Time",
+    "status": "Requires Dev",
+    "delivery": "Requires Dev"
+  },
+  {
+    "id": "f-ai-ss-scope-location",
+    "parent": "Point of Sale (POS)",
+    "type": "feature",
+    "area": "Suggestive Selling",
+    "name": "Configurable by location/region",
+    "status": "Requires Dev",
+    "delivery": "Requires Dev"
+  },
+  {
+    "id": "f-ai-ss-customer-display",
+    "parent": "Point of Sale (POS)",
+    "type": "feature",
+    "area": "Suggestive Selling",
+    "name": "Prompts on customer-facing display; tap-to-add",
+    "status": "Requires Dev",
+    "delivery": "Requires Dev"
+  },
+  {
+    "id": "f-ai-ss-receipt",
+    "parent": "Point of Sale (POS)",
+    "type": "feature",
+    "area": "Suggestive Selling",
+    "name": "Configurable suggestive selling on receipts",
+    "status": "Requires Dev",
+    "delivery": "Requires Dev"
+  },
+  {
+    "id": "f-int-workday",
+    "parent": "Integrations",
+    "type": "integration",
+    "area": "HRIS",
+    "name": "Workday (HRIS) integration",
+    "status": "Requires Dev",
+    "delivery": "Requires Dev"
+  },
+  {
+    "id": "f-int-ezcater",
+    "parent": "Integrations",
+    "type": "integration",
+    "area": "Ordering",
+    "name": "EZCater",
+    "status": "Requires Dev",
+    "delivery": "Requires Dev"
+  },
+  {
+    "id": "f-int-ebt-snap",
+    "parent": "Integrations",
+    "type": "integration",
+    "area": "Payments",
+    "name": "EBT / SNAP",
+    "status": "Requires Dev",
+    "delivery": "Requires Dev"
+  },
+  {
+    "id": "f-int-braze",
+    "parent": "Integrations",
+    "type": "integration",
+    "area": "Marketing",
+    "name": "Braze",
+    "status": "Requires Dev",
+    "delivery": "Requires Dev"
+  },
+  {
+    "id": "f-int-trustarc",
+    "parent": "Integrations",
+    "type": "integration",
+    "area": "Privacy",
+    "name": "TrustArc",
+    "status": "Requires Dev",
+    "delivery": "Requires Dev"
+  },
+  {
+    "id": "f-int-direct-pay",
+    "parent": "Integrations",
+    "type": "integration",
+    "area": "E-commerce",
+    "name": "Direct Payment (E-Comm)",
+    "status": "Requires Dev",
+    "delivery": "Requires Dev"
+  },
+  {
+    "id": "f-int-avatax",
+    "parent": "Integrations",
+    "type": "integration",
+    "area": "Tax",
+    "name": "Avalara AvaTax",
+    "status": "Requires Dev",
+    "delivery": "Requires Dev"
+  },
+  {
+    "id": "f-int-loyalty-3p",
+    "parent": "Integrations",
+    "type": "integration",
+    "area": "Loyalty",
+    "name": "3rd-party loyalty (Paytronix, etc.)",
+    "status": "Requires Dev",
+    "delivery": "Requires Dev"
+  },
+  {
+    "id": "f-int-medallia",
+    "parent": "Integrations",
+    "type": "integration",
+    "area": "CX",
+    "name": "Medallia Customer Feedback",
+    "status": "Requires Dev",
+    "delivery": "Requires Dev"
+  },
+  {
+    "id": "f-int-smg",
+    "parent": "Integrations",
+    "type": "integration",
+    "area": "CX",
+    "name": "SMG Customer Satisfaction",
+    "status": "Requires Dev",
+    "delivery": "Requires Dev"
+  },
+  {
+    "id": "f-int-cctv",
+    "parent": "Integrations",
+    "type": "integration",
+    "area": "Loss Prevention",
+    "name": "CCTV/video correlation with suspicious transactions",
+    "status": "Requires Dev",
+    "delivery": "Requires Dev"
+  },
+  {
+    "id": "f-int-connectwise",
+    "parent": "Integrations",
+    "type": "integration",
+    "area": "ITSM",
+    "name": "ConnectWise",
+    "status": "Requires Dev",
+    "delivery": "Requires Dev"
+  },
+  {
+    "id": "f-int-decision-logic",
+    "parent": "Integrations",
+    "type": "integration",
+    "area": "Security",
+    "name": "Decision Logic – PCI & Security",
+    "status": "Requires Dev",
+    "delivery": "Requires Dev"
+  },
+  {
+    "id": "f-int-smart-safe-titan",
+    "parent": "Integrations",
+    "type": "integration",
+    "area": "Cash Management",
+    "name": "Smart Safe – Titan",
+    "status": "Requires Dev",
+    "delivery": "Requires Dev"
+  },
+  {
+    "id": "f-int-smart-safe-brinks",
+    "parent": "Integrations",
+    "type": "integration",
+    "area": "Cash Management",
+    "name": "Smart Safe – Brinks",
+    "status": "Requires Dev",
+    "delivery": "Requires Dev"
+  },
+  {
+    "id": "f-int-smart-safe-loomis",
+    "parent": "Integrations",
+    "type": "integration",
+    "area": "Cash Management",
+    "name": "Smart Safe – Loomis",
+    "status": "Requires Dev",
+    "delivery": "Requires Dev"
+  },
+  {
+    "id": "f-payments-single-mid",
+    "parent": "Payments",
+    "type": "feature",
+    "area": "Acquiring",
+    "name": "Single MID using device serials to attribute park volume",
+    "status": "Requires Dev",
+    "delivery": "Requires Dev",
+    "workaround": "Gateway tokens include terminal serial; settlement reports group by serial->park mapping for volume discounts."
+  }
+]

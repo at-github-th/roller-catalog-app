@@ -1,0 +1,237 @@
+Product - Home Page
+Page Owner
+Release Home Page
+Tech Goals & Planning
+Tech All Hands Meetings
+Assign Waivers to Tickets
+Availability selector 2.0
+Billing 2.0
+Campaign Monitor Integration (ROLLER MAIL)
+Client Pre/Post Deploy Testing & Training & Upcoming Features Pipeline
+Cashless
+Club Apparel
+Consumer Facing POS Screen
+Customer Marketing Options
+Customer Segmentation
+Data Capture on Checkout Widget
+Data Importer
+Discount Refactor
+Donations Module
+Duplicating Products/Venues
+Email Template Editor
+Exports for Various Accounting Softwares
+FacePass
+FAQs
+FetchRev Integration
+In-Platform Support Integration
+Integrations1
+Operations Dashboard
+Local Gate Server
+Mobile App
+Notification Engine
+Packages 2.0
+Receipt Template Editor
+Recurring Passes
+ROLLER Admin/PENDO Integration
+ROLLER Admin/Promoter.io Integration
+ROLLER Admin/Zendesk Integration
+ROLLER API Use Cases
+ROLLER Collect
+ROLLER Tickets
+Sales Tools (DRAFT)
+Self Serve Kiosk
+Self Serve Kiosk - Food and Beverage
+SMS Ticketing
+Stock Products w/ Inventory Control
+T2 Connect - Marketing Platform (Email,SmS,Social)
+Template for Feature Requirements (NEW)
+Third Party Ticketing
+Time Tracker
+Tipping / Gratuities
+Translations
+Venue Manager Grid 2.0
+Venue Manager Translations
+Waiver Enhancements
+Waiver Kiosk
+Westpac Gateway Integration (PayWay)
+Westpac Terminal Integration (PC-EFTPOS)
+WRISTPASS - MASTER FEATURE
+X - Booking Management
+X - Dashboard
+X - Reporting
+X - Waivers
+Success Metrics
+Agent Booking Management
+Gate Check in App
+Memberships - old
+Data Warehouse
+Reports 2.0
+Daily Capacity View: Updated
+Gift Cards
+Monthly Calendar View
+Guest Experience Index
+Loyalty
+Groupon Redemption
+HQ Venue Management
+Dashboard 2.0
+Close Off Day Procedure
+Schedule Manager
+POS Smart Menu
+ROLLER Admin Roles
+Decommissioned Venues
+ROLLER Reporting
+Groupon Tender Confirmation
+Emarsys Integration
+InMoment Integration
+Podium Integration
+Xero Export
+Collect
+Beta Feature Testing: Smart Menu's
+Feature Testing: Xero export
+Reporting Application
+Reporting API Endpoints
+RFID POS Security
+POS - Bulk Check In
+Ability to Adjust POS Till Records
+Checkout v3
+Discounted Gift Cards
+Venue Financial Reconciliation
+Gift Card Enhancements
+X - Currency / Tax / Country / Locale / Localisation
+Cost of Goods Sold (COGS)
+Packages Enhancements
+Activity Center
+EFSTA Integration - France
+Enhancements to Guest Segmentation
+Archived
+Product Delivery Processes
+Feature Deployment Workflow
+Feature Requirements Gathering Process
+JIRA Guide For Developers
+Technical Support Escalation Process (old document)
+Pre-sales scoping requests and custom development request process
+CSM // Custom Development Pre-scoping Guide
+UAT Brief for CS
+Feature Lifecycle 2.0
+Feature Release Process Guide
+Feature Release Process Checklist
+How to work with Epics
+Delivery checkpoints
+Pricing Model 2.0
+Compliance and Security
+Venue Manager sitemap
+Platform efficiency tasks / code concerns
+Pricing Model 2.0 - Market Feedback
+How-to articles
+Retros
+Templates for Confluence Documentation
+NEW Functionality Specifications
+POS
+Online Checkout
+CX 3.0 Scoping
+Venue Manager
+Reporting
+Guest Record of the Future
+cPanel
+User Permissions for Control Panel
+Authentication
+Past documentation
+Authentication roadmap
+Payments
+Adyen Marketpay
+Subscription Management
+Chargebee
+Implementation - Phase 1
+ROLLER Payments billing integration
+Fisakly usage billing integration
+API excess usage billing integration
+Memberships
+Tipping Updates
+Tipping Updates - Research
+Tipping Updates - Features
+HQ business rules
+Products (HQ)
+Apps (HQ)
+Product requirements
+Museum Requirements
+Zoo Industry Requirements
+Membership Enhancements 2021
+Membership Enhancements - Credits
+Membership Enhancements - Pausing memberships
+Membership Enhancements - Forward cancellation dates
+Integrated Data Analysis Research
+Food, Beverage & Merchandise POS
+Membership Enhancements - Minimum Membership Periods
+Membership Enhancements - Refactoring memberships
+Membership Enhancements - Refactoring memberships
+HQ Venue Management Enhancements
+HQ Product Bulk Updates
+Multi Venue Search
+HQ Discount Code Management
+HQ POS Templates
+HQ Checkouts
+HQ Schedule Management
+Online Checkout v3
+Web analytics & tracking requirements
+Intercard Integration
+GTM Requirements
+KDS Integration
+Amusement Connect Integration
+Discounts - Discounting items to a specific price
+Functional Specifications
+Booster Modal - functional specification
+Daily Capacity View 2.0 - Functional specification (example)
+Staff 2.0 — Functional Specification
+Locations 2.0 — Functional Specification
+VM grid 2.0 — Functional Specification
+Block Capacity 2.0 — Functional Specification
+SSK discounts & gift cards — Functional Specification
+POS Login 2.0 — Functional Specification
+POS Menu bar 2.0 — Functional Specification
+POS Discounts Flyout - Functional Spec
+Timetracker Improvements — Functional Specification
+VM POS App Settings (Receipts) — Functional Specification
+POS Booking cancelation prompt on Refunds — Functional Specification
+Smart menu (VM) - Functional specification
+Smart Menu (POS) - Functional specification
+HQ staff and permissions — Functional Specification
+Dashboard 2.0 — Functional Specification
+In-app support (Intercom phase) — Functional Specification
+VM Notification bar — Functional Specification
+Product Feedback Group - Clients
+Fraud Prevention
+Strategy Initiatives
+Platform Environments
+Venue Walk Through
+VM UX audit — May 2021
+Bookings
+Product
+Guests
+Reports
+Apps
+Settings
+Products 3
+Scope
+UX roadmap
+CS interviews & notes
+Landscape research
+Reasons for the explosion of product types
+Why venues create and edit products
+Existing problems
+Solutions
+PMM and PM Planning Session
+Release Team Process
+Design process
+Guest Experience Score
+Product Team Showcase
+Product Team Showcase - 15/10/2021
+Webhooks WIP Agenda and Notes
+Processes
+Goal setting & reporting
+Epic Template - draft
+Product Roadmaps
+Past Product Roadmaps
+2023 H1 Roadmap
+ROLLER Payments via API
+Product x Operations
+Retrospectives (2)
